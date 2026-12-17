@@ -1,0 +1,6 @@
+{
+  "name": "Toán 10 – Bài 16: Hàm số bậc hai",
+  "description": "Ứng dụng học tập song ngữ Việt – Anh Toán 10 (KNTT) Bài 16: Hàm số bậc hai với lý thuyết tương tác, phòng thí nghiệm parabol, SGK tương tác, luyện tập và gia sư AI.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
